@@ -59,6 +59,16 @@ const personalProjects = [
         github: "https://github.com/dan123-byte/system-resource-monitor",
         isLocal: true
     },
+
+    {
+        title: "Password Generator",
+        image: "/portfolio-website/assets/password-generator.PNG",
+        description:
+            "A simple and modern password generator.",
+        technologies: ["HTML", "JavaScript", "CSS"],
+        github: "https://github.com/dan123-byte/password-generator",
+        demo: "https://dan123-byte.github.io/password-generator/",
+    },
 ];
 
 function PersonalProjects() {
