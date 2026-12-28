@@ -58,7 +58,6 @@ function Navbar() {
                     />
                 </a>
 
-                {/* Mobile Button */}
                 <button
                     className="navbar-toggler"
                     type="button"
@@ -71,14 +70,12 @@ function Navbar() {
                     <span className="navbar-toggler-icon"></span>
                 </button>
 
-                {/* Navigation */}
                 <div
                     className="collapse navbar-collapse"
                     id="mainNavbar"
                 >
                     <ul className="navbar-nav ms-auto mb-2 mb-lg-0">
 
-                        {/* Home */}
                         <li className="nav-item">
                             <a
                                 className={`nav-link ${
@@ -92,7 +89,6 @@ function Navbar() {
                             </a>
                         </li>
 
-                        {/* Education */}
                         <li className="nav-item">
                             <a
                                 className={`nav-link ${
@@ -106,7 +102,6 @@ function Navbar() {
                             </a>
                         </li>
 
-                        {/* Projects */}
                         <li className="nav-item">
                             <a
                                 className={`nav-link ${
@@ -120,7 +115,6 @@ function Navbar() {
                             </a>
                         </li>
 
-                        {/* Personal Projects */}
                         <li className="nav-item">
                             <a
                                 className={`nav-link ${
@@ -134,7 +128,6 @@ function Navbar() {
                             </a>
                         </li>
 
-                        {/* Skills */}
                         <li className="nav-item">
                             <a
                                 className={`nav-link ${
@@ -148,29 +141,39 @@ function Navbar() {
                             </a>
                         </li>
 
-                        {/* Dark / Light Mode */}
-                            <li className="nav-item theme-toggle-item">
-                                <button
-                                    className={`theme-toggle ${darkMode ? "dark" : "light"}`}
-                                    onClick={() => setDarkMode(!darkMode)}
-                                    aria-label={
-                                        darkMode
-                                            ? "Switch to light mode"
-                                            : "Switch to dark mode"
-                                    }
-                                    title={
-                                        darkMode
-                                            ? "Light mode"
-                                            : "Dark mode"
-                                    }
-                                >
-                                    <span className="theme-toggle-track">
-                                        <span className="theme-toggle-icon">
-                                            {darkMode ? "☀" : "☾"}
-                                        </span>
+                        <li className="nav-item">
+                            <a
+                                className={`nav-link ${
+                                    activeSection === "certifications" ? "active" : ""
+                                }`}
+                                href="#certifications"
+                            >
+                                Certifications
+                            </a>
+                        </li>
+
+                        <li className="nav-item theme-toggle-item">
+                            <button
+                                className={`theme-toggle ${darkMode ? "dark" : "light"}`}
+                                onClick={() => setDarkMode(!darkMode)}
+                                aria-label={
+                                    darkMode
+                                        ? "Switch to light mode"
+                                        : "Switch to dark mode"
+                                }
+                                title={
+                                    darkMode
+                                        ? "Light mode"
+                                        : "Dark mode"
+                                }
+                            >
+                                <span className="theme-toggle-track">
+                                    <span className="theme-toggle-icon">
+                                        {darkMode ? "☀" : "☾"}
                                     </span>
-                                </button>
-                            </li>
+                                </span>
+                            </button>
+                        </li>
 
                     </ul>
                 </div>

@@ -7,6 +7,7 @@ import TechnicalSkills from "./components/TechnicalSkills";
 import Footer from "./components/Footer";
 import ScrollProgress from "./components/ScrollProgress";
 import BackToTop from "./components/BackToTop";
+import Certifications from "./components/Certifications";
 
 function App() {
     return (
@@ -20,6 +21,7 @@ function App() {
                 <Projects />
                 <PersonalProjects />
                 <TechnicalSkills />
+                <Certifications />
             </main>
 
             <BackToTop />
