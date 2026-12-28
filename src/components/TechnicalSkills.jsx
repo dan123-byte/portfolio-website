@@ -178,7 +178,6 @@ function TechnicalSkills() {
         <section id="technical-skills">
             <div className="technical-container">
 
-                {/* Header */}
                 <div className="technical-header">
                     <span className="section-label">
                         EXPERTISE
@@ -193,7 +192,6 @@ function TechnicalSkills() {
                     </p>
                 </div>
 
-                {/* Category Dropdown */}
                 <div className="skills-category-selector">
                     <label htmlFor="skill-category">
                         SKILL CATEGORY
@@ -221,7 +219,6 @@ function TechnicalSkills() {
                     </div>
                 </div>
 
-                {/* Skills Panel */}
                 <div className="skills-panel">
 
                     <div className="skills-panel-header">

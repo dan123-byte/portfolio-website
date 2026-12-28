@@ -60,7 +60,6 @@ function Footer() {
                 </div>
             </div>
 
-            {/* Bottom Navigation */}
             <div className="footer-bottom">
                 <p className="footer-copyright">
                     © {new Date().getFullYear()} Daniel Tababa.
@@ -76,6 +75,7 @@ function Footer() {
                     <a href="#projects">Work Projects</a>
                     <a href="#personal-projects">Personal Projects</a>
                     <a href="#technical-skills">Skills</a>
+                    <a href="#certifications">Certifications</a>
                 </nav>
             </div>
         </footer>
