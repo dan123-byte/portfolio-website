@@ -3,7 +3,6 @@ function Footer() {
     return (
         <footer className="site-footer">
             <div className="footer-main">
-                {/* Logo */}
                 <div className="left-footer">
                     <a href="#home-1" aria-label="Back to home">
                         <img
@@ -14,7 +13,6 @@ function Footer() {
                     </a>
                 </div>
 
-                {/* Developer Information */}
                 <div className="right-footer">
                     <p className="footer-eyebrow">
                         DEVELOPER PORTFOLIO
@@ -27,7 +25,6 @@ function Footer() {
                         and backend solutions.
                     </p>
 
-                    {/* Social Links */}
                     <div className="footer-socials">
                         <a
                             href="mailto:danielandrei.tababa@gmail.com"
