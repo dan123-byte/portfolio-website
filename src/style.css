@@ -1133,8 +1133,6 @@ section {
     margin: 0 auto;
 }
 
-/* Main Card */
-
 .personal-project-card {
     position: relative;
 
@@ -1184,8 +1182,6 @@ section {
         transform: translateY(0);
     }
 }
-
-/* Project Image */
 
 .personal-project-image {
     position: relative;
@@ -1266,8 +1262,6 @@ section {
     opacity: 1;
 }
 
-/* Project Top */
-
 .personal-project-top {
     display: flex;
     align-items: center;
@@ -1328,8 +1322,6 @@ section {
     transform: translateY(-3px);
 }
 
-/* Project Content */
-
 .personal-project-card h3 {
     margin: 0 30px 12px;
 
@@ -1380,8 +1372,6 @@ section {
     border-color: var(--second-orange);
     background: #fff7e8;
 }
-
-/* Project Links */
 
 .personal-project-links {
     display: flex;
@@ -1442,8 +1432,6 @@ section {
     color: var(--deep-navy);
 }
 
-/* Disabled Demo */
-
 .disabled-demo {
     color: #94a3b8 !important;
     cursor: not-allowed;
@@ -1475,8 +1463,6 @@ section {
     opacity: 0.8;
     pointer-events: none;
 }
-
-/* Project Navigation */
 
 .personal-project-navigation {
     display: flex;
@@ -1595,10 +1581,6 @@ section {
     color: var(--white);
 }
 
-/* =========================================================
-   TECHNICAL SKILLS
-========================================================= */
-
 #technical-skills {
     padding: var(--section-padding);
 
@@ -1617,8 +1599,6 @@ section {
     max-width: 680px;
     margin-bottom: 40px;
 }
-
-/* Category Selector */
 
 .skills-category-selector {
     width: 100%;
@@ -1695,8 +1675,6 @@ section {
     pointer-events: none;
 }
 
-/* Skills Panel */
-
 .skills-panel {
     position: relative;
 
@@ -1764,8 +1742,6 @@ section {
     font-weight: 700;
 }
 
-/* Skills Grid */
-
 .skills-grid {
     display: grid;
 
@@ -1773,8 +1749,6 @@ section {
 
     gap: 14px;
 }
-
-/* Skill Cards */
 
 .skill-card {
     display: flex;
@@ -1805,8 +1779,6 @@ section {
 
     box-shadow: var(--shadow-md);
 }
-
-/* Skill Icons */
 
 .skill-icon {
     display: flex;
@@ -1861,10 +1833,6 @@ section {
     overflow-wrap: anywhere;
 }
 
-/* =========================================================
-   CERTIFICATIONS
-========================================================= */
-
 #certifications {
     position: relative;
 
@@ -1884,8 +1852,6 @@ section {
 .certifications-header {
     max-width: 680px;
 }
-
-/* Carousel */
 
 .certifications-carousel {
     position: relative;
@@ -1919,8 +1885,6 @@ section {
     will-change: transform;
 }
 
-/* Certification Card */
-
 .certification-card {
     display: flex;
     flex: 0 0 calc(50% - 24px);
@@ -1952,8 +1916,6 @@ section {
     box-shadow: var(--shadow-lg);
 }
 
-/* Certification Top */
-
 .certification-card .project-top {
     display: flex;
     align-items: center;
@@ -1983,8 +1945,6 @@ section {
     font-weight: 650;
 }
 
-/* Certificate Image */
-
 .certificate-image {
     display: block;
 
@@ -2000,8 +1960,6 @@ section {
 
     background: var(--surface-secondary);
 }
-
-/* Certification Content */
 
 .certification-card .project-content {
     display: flex;
@@ -2063,8 +2021,6 @@ section {
     font-weight: 650;
 }
 
-/* Certificate Link */
-
 .certification-card .certificate-link,
 #certifications .certificate-link {
     display: inline-flex !important;
@@ -2111,8 +2067,6 @@ section {
 
     box-shadow: var(--shadow-sm);
 }
-
-/* Certification Carousel Controls */
 
 .certifications-carousel .carousel-button {
     display: flex;
@@ -2188,10 +2142,6 @@ section {
     width: 25px;
     background: var(--second-orange);
 }
-
-/* =========================================================
-   FOOTER
-========================================================= */
 
 footer {
     display: flex;
@@ -2362,10 +2312,6 @@ footer .footer-nav a:hover {
     color: var(--second-orange);
 }
 
-/* =========================================================
-   THEME TOGGLE
-========================================================= */
-
 .theme-toggle-item {
     display: flex;
     align-items: center;
@@ -2467,10 +2413,6 @@ footer .footer-nav a:hover {
     transform: translateX(28px) scale(0.92);
 }
 
-/* =========================================================
-   DARK MODE - GLOBAL
-========================================================= */
-
 body.dark-mode {
     background: #0f172a;
     color: #f8fafc;
@@ -2506,10 +2448,6 @@ body.dark-mode .scroll-progress-container {
 body.dark-mode .scroll-progress-bar {
     background: var(--second-orange);
 }
-
-/* =========================================================
-   DARK MODE - HOME
-========================================================= */
 
 body.dark-mode #home-1 {
     background:
@@ -2569,10 +2507,6 @@ body.dark-mode #home-2 {
     );
 }
 
-/* =========================================================
-   DARK MODE - EDUCATION
-========================================================= */
-
 body.dark-mode #education {
     background: #0f172a;
 }
@@ -2610,10 +2544,6 @@ body.dark-mode .education-arrow:hover {
 body.dark-mode .progress-line {
     background: #334155;
 }
-
-/* =========================================================
-   DARK MODE - PROJECTS
-========================================================= */
 
 body.dark-mode #projects {
     background: #0f172a;
@@ -2672,10 +2602,6 @@ body.dark-mode .carousel-dot {
 body.dark-mode .carousel-dot.active {
     background: var(--second-orange);
 }
-
-/* =========================================================
-   DARK MODE - PERSONAL PROJECTS
-========================================================= */
 
 body.dark-mode #personal-projects {
     background: #0f172a;
@@ -2807,10 +2733,6 @@ body.dark-mode .personal-projects-footer a:hover {
     color: var(--deep-navy);
 }
 
-/* =========================================================
-   DARK MODE - TECHNICAL SKILLS
-========================================================= */
-
 body.dark-mode #technical-skills {
     background: #0f172a;
     border-top-color: #334155;
@@ -2868,10 +2790,6 @@ body.dark-mode .skill-icon {
 body.dark-mode .skill-card > span {
     color: #cbd5e1;
 }
-
-/* =========================================================
-   DARK MODE - CERTIFICATIONS
-========================================================= */
 
 body.dark-mode #certifications {
     background: #0f172a;
@@ -2954,10 +2872,6 @@ body.dark-mode #certifications .carousel-dot.active {
     background: var(--second-orange);
 }
 
-/* =========================================================
-   DARK MODE - FOOTER
-========================================================= */
-
 body.dark-mode footer {
     background: linear-gradient(
         135deg,
@@ -2976,17 +2890,11 @@ body.dark-mode footer .footer-socials a:hover {
     color: var(--deep-navy);
 }
 
-/* =========================================================
-   TABLET RESPONSIVE
-========================================================= */
-
 @media (max-width: 991px) {
 
     :root {
         --section-padding: 65px 5% 70px;
     }
-
-    /* Navigation */
 
     .navbar {
         padding: 8px 4%;
@@ -3001,8 +2909,6 @@ body.dark-mode footer .footer-socials a:hover {
         margin-left: 0;
         margin-top: 10px;
     }
-
-    /* Home */
 
     #home-1 {
         flex-direction: column;
@@ -3053,8 +2959,6 @@ body.dark-mode footer .footer-socials a:hover {
         justify-content: center;
     }
 
-    /* Education */
-
     .education-cards {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -3062,8 +2966,6 @@ body.dark-mode footer .footer-socials a:hover {
     .education-card:nth-child(3) {
         display: none;
     }
-
-    /* Projects */
 
     .projects-carousel {
         gap: 12px;
@@ -3084,8 +2986,6 @@ body.dark-mode footer .footer-socials a:hover {
         flex: 0 0 calc(50% - 9px);
     }
 
-    /* Personal Projects */
-
     #personal-projects {
         padding: 65px 5% 70px;
     }
@@ -3093,8 +2993,6 @@ body.dark-mode footer .footer-socials a:hover {
     .personal-project-card {
         border-radius: 17px;
     }
-
-    /* Technical Skills */
 
     #technical-skills {
         padding: 65px 5% 70px;
@@ -3124,13 +3022,9 @@ body.dark-mode footer .footer-socials a:hover {
         height: 43px;
     }
 
-    /* Certifications */
-
     #certifications {
         padding: 65px 5% 70px;
     }
-
-    /* Footer */
 
     footer {
         padding: 50px 6%;
@@ -3155,10 +3049,6 @@ body.dark-mode footer .footer-socials a:hover {
     }
 }
 
-/* =========================================================
-   MOBILE RESPONSIVE
-========================================================= */
-
 @media (max-width: 600px) {
 
     :root {
@@ -3168,8 +3058,6 @@ body.dark-mode footer .footer-socials a:hover {
     .blank-section {
         height: 25px;
     }
-
-    /* Global Headings */
 
     .education-header,
     .projects-header,
@@ -3196,8 +3084,6 @@ body.dark-mode footer .footer-socials a:hover {
         font-size: 0.9rem;
     }
 
-    /* Navigation */
-
     .navbar-logo {
         height: 43px;
     }
@@ -3217,8 +3103,6 @@ body.dark-mode footer .footer-socials a:hover {
     .theme-toggle-item {
         margin-top: 8px;
     }
-
-    /* Home */
 
     #home-1 {
         min-height: auto;
@@ -3265,8 +3149,6 @@ body.dark-mode footer .footer-socials a:hover {
         font-size: 0.82rem;
     }
 
-    /* Home Second */
-
     #home-2 {
         padding: 48px 25px;
         gap: 25px;
@@ -3286,8 +3168,6 @@ body.dark-mode footer .footer-socials a:hover {
 
         font-size: 1.35rem;
     }
-
-    /* Education */
 
     .education-cards {
         grid-template-columns: 1fr;
@@ -3319,8 +3199,6 @@ body.dark-mode footer .footer-socials a:hover {
     .education-progress {
         min-width: 115px;
     }
-
-    /* Projects */
 
     .projects-carousel {
         gap: 8px;
@@ -3374,8 +3252,6 @@ body.dark-mode footer .footer-socials a:hover {
     .carousel-indicators {
         margin-top: 20px;
     }
-
-    /* Personal Projects */
 
     .personal-projects-heading {
         margin-bottom: 30px;
@@ -3462,8 +3338,6 @@ body.dark-mode footer .footer-socials a:hover {
         margin-top: 28px;
     }
 
-    /* Technical Skills */
-
     .skills-category-selector {
         max-width: none;
         margin-bottom: 20px;
@@ -3521,8 +3395,6 @@ body.dark-mode footer .footer-socials a:hover {
     .skill-card > span {
         font-size: 0.68rem;
     }
-
-    /* Certifications */
 
     .certifications-carousel {
         gap: 8px;
@@ -3590,8 +3462,6 @@ body.dark-mode footer .footer-socials a:hover {
         padding-top: 8px;
     }
 
-    /* Footer */
-
     footer {
         padding: 40px 22px 23px;
     }
@@ -3658,8 +3528,6 @@ body.dark-mode footer .footer-socials a:hover {
         font-size: 0.76rem;
     }
 
-    /* Back to Top */
-
     .back-to-top {
         right: 17px;
         bottom: 18px;
@@ -3671,10 +3539,6 @@ body.dark-mode footer .footer-socials a:hover {
         font-size: 20px;
     }
 }
-
-/* =========================================================
-   EXTRA SMALL MOBILE
-========================================================= */
 
 @media (max-width: 380px) {
 
@@ -3714,10 +3578,6 @@ body.dark-mode footer .footer-socials a:hover {
     }
 }
 
-/* =========================================================
-   GLOBAL INTERACTIONS
-========================================================= */
-
 a:focus-visible,
 button:focus-visible {
     outline: 3px solid var(--second-orange);
@@ -3740,10 +3600,6 @@ button,
     }
 }
 
-/* =========================================================
-   ANIMATIONS
-========================================================= */
-
 @keyframes fadeUp {
     from {
         opacity: 0;
@@ -3755,10 +3611,6 @@ button,
         transform: translateY(0);
     }
 }
-
-/* =========================================================
-   REDUCED MOTION
-========================================================= */
 
 @media (prefers-reduced-motion: reduce) {
 

@@ -46,7 +46,6 @@ function Navbar() {
         <nav className="navbar navbar-expand-lg navbar-dark shadow-sm sticky-top">
             <div className="container">
 
-                {/* Logo */}
                 <a
                     className="navbar-brand d-flex align-items-center gap-2"
                     href="#home-1"

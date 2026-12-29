@@ -94,8 +94,6 @@ function Projects() {
     return (
         <section id="projects">
             <div className="container projects-container">
-
-                {/* Section Header */}
                 <div className="projects-header">
                     <span className="section-label">
                         SELECTED WORK
@@ -110,10 +108,7 @@ function Projects() {
                     </p>
                 </div>
 
-                {/* Carousel */}
                 <div className="projects-carousel">
-
-                    {/* Previous Button */}
                     <button
                         className="carousel-button carousel-prev"
                         onClick={previousProjects}
@@ -123,7 +118,6 @@ function Projects() {
                         &#8592;
                     </button>
 
-                    {/* Viewport */}
                     <div className="projects-viewport">
                         <div
                             className="projects-grid"
@@ -175,7 +169,6 @@ function Projects() {
                         </div>
                     </div>
 
-                    {/* Next Button */}
                     <button
                         className="carousel-button carousel-next"
                         onClick={nextProjects}
@@ -188,7 +181,6 @@ function Projects() {
                     </button>
                 </div>
 
-                {/* Carousel Indicators */}
                 <div className="carousel-indicators">
                     {Array.from({
                         length: projects.length - 1,

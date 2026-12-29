@@ -45,8 +45,6 @@ function Education() {
         <section id="education">
 
             <div className="education-container">
-
-                {/* Section Header */}
                 <div className="education-header">
                     <span className="section-label">
                         ACADEMIC JOURNEY
@@ -60,7 +58,6 @@ function Education() {
                     </p>
                 </div>
 
-                {/* Education Cards */}
                 <div className="education-carousel">
 
                     <div className="education-cards">
@@ -106,7 +103,6 @@ function Education() {
 
                     </div>
 
-                    {/* Controls */}
                     <div className="education-controls">
 
                         <button
